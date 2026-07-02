@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "product_id": "travelagent",
+  "product_name": "TravelAgentTasksAI",
+  "official_domain": "travelagenttasksai.com",
+  "official_github_repo": "https://github.com/laudoluxDev/travelagenttasksai-mcp",
+  "official_package": "@tasksai/install",
+  "installer": {
+    "preferred": "npx",
+    "npx": {
+      "command": "npx",
+      "args": [
+        "@tasksai/install",
+        "travelagent",
+        "--source",
+        "https://github.com/laudoluxDev/travelagenttasksai-mcp"
+      ],
+      "requires": [
+        "node",
+        "npm",
+        "npx"
+      ]
+    }
+  },
+  "supported_clients": [
+    "claude_desktop",
+    "cursor",
+    "windsurf",
+    "codex"
+  ],
+  "auth": {
+    "method": "browser_device_flow",
+    "connect_url": "https://travelagenttasksai.com/connect",
+    "fallback": "license_key"
+  },
+  "security": {
+    "require_domain_verification": true,
+    "require_repo_verification": true,
+    "disallow_arbitrary_manifest_commands": true,
+    "native_installer_user_approval_required": true
+  },
+  "health_check": {
+    "command": "npx",
+    "args": [
+      "@tasksai/install",
+      "travelagent",
+      "doctor"
+    ]
+  },
+  "uninstall": {
+    "command": "npx",
+    "args": [
+      "@tasksai/install",
+      "travelagent",
+      "uninstall"
+    ]
+  },
+  "support": {
+    "url": "https://travelagenttasksai.com/support",
+    "email": "support@travelagenttasksai.com"
+  }
+}
