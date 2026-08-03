@@ -3,7 +3,7 @@
   "product_id": "travelagent",
   "product_name": "TravelAgentTasksAI",
   "official_domain": "travelagenttasksai.com",
-  "official_github_repo": "https://github.com/laudoluxDev/travelagenttasksai-mcp",
+  "official_github_repo": "https://github.com/TasksAI-Official/travelagenttasksai-mcp",
   "official_package": "@tasksai/install",
   "installer": {
     "preferred": "npx",
@@ -13,7 +13,7 @@
         "@tasksai/install",
         "travelagent",
         "--source",
-        "https://github.com/laudoluxDev/travelagenttasksai-mcp"
+        "https://github.com/TasksAI-Official/travelagenttasksai-mcp"
       ],
       "requires": [
         "node",
